@@ -6,6 +6,16 @@ the whole song loops.
 
 ![Sequencer grid](docs/screenshot.png)
 
+## Start here
+
+If you only have a few minutes, look at these:
+
+1. [`Song`](src/main/java/com/abhinavmishra/sequencer/model/Song.java): the one place edits happen. It tells the screen and the player about each change.
+2. [`MidiPlayer`](src/main/java/com/abhinavmishra/sequencer/midi/MidiPlayer.java): rebuilds the music during playback without losing its place.
+3. [`NoteGridPanel`](src/main/java/com/abhinavmishra/sequencer/ui/NoteGridPanel.java): the grid drawing and all the mouse editing.
+
+22 tests pass for the song model, copy and paste, file format and MIDI builder. The window and mouse controls have no automated tests.
+
 ## Features
 
 - **Note grid**: rows are pitches C2–C7, columns are sixteenth-note steps, with beat and bar lines.
